@@ -1,0 +1,63 @@
+/* NAVBAR hover */
+.nav-link {
+    transition: color 0.1s, transform 0.1s;
+}
+
+.nav-link:hover {
+    color: #0d6efd;
+    transform: translateY(-2px);
+}
+
+/* ACTIVE NAV ITEM */
+.nav-pills .nav-link.active {
+    background-color: #0d6efd;
+    color: #fff;
+    border-radius: 50px;
+}
+
+/* FOOTER hover effect */
+footer a.nav-link {
+    transition: color 0.3s, transform 0.2s;
+}
+
+footer a.nav-link:hover {
+    color: #0d6efd;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* Hero image */
+.hero-img {
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.hero-section {
+    padding: 100px 0;
+    background: #f8f9fa;
+}
+
+/* Contact Card */
+.contact-card {
+    padding: 40px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+ /* Project Card Hover */
+ .card:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+     transition: all 0.3s ease;
+ }
+  /* CARD STYLING */
+  .card-custom {
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .card-custom:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+  }
